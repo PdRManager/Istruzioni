@@ -1,0 +1,28 @@
+(function(){
+'use strict';
+var KEY='pdr_istruzioni_uffici_v1';
+var valid=['banca','lavoro','buste','coordinamento'];
+var map={conti:['banca'],lavori:['lavoro','buste'],buste:['buste'],ragazzi:['lavoro'],aziende:['lavoro'],animatori:['lavoro'],happycard:['lavoro'],contatti:['coordinamento'],sincronia:valid,utenti:valid};
+var selection=null, memory=false;
+try { var raw=localStorage.getItem(KEY); if(raw){var parsed=JSON.parse(raw);if(Array.isArray(parsed)){selection=parsed.filter(function(v,i){return valid.indexOf(v)>=0 && parsed.indexOf(v)===i;});if(!selection.length)selection=null;}} }catch(e){}
+var sub=/\/guida-completa\//.test(location.pathname), home=(sub?'../':'')+'index.html';
+var nav=document.querySelector('.site-nav');
+if(nav){var change=document.createElement('a');change.href=home+'?uffici=1';change.textContent='Cambia uffici';change.className='cambia-uffici';nav.appendChild(change);}
+function showSelected(){
+ document.querySelectorAll('[data-ufficio]').forEach(function(el){el.hidden=!!selection && selection.indexOf(el.dataset.ufficio)<0;});
+ if(selection && /\/schermate\.html$/.test(location.pathname)){
+  document.querySelectorAll('a.tessera[href^="schermata-"]').forEach(function(el){var m=el.getAttribute('href').match(/^schermata-([a-z]+)\.html/);if(m && map[m[1]])el.hidden=!map[m[1]].some(function(x){return selection.indexOf(x)>=0;});});
+  var lead=document.querySelector('.cappello .guida');if(lead)lead.textContent='Vedi le schermate legate agli uffici selezionati e quelle comuni. La disponibilità effettiva dipende anche dal ruolo nel programma.';
+ }
+}
+var chooser=document.getElementById('selezione-uffici'), content=document.getElementById('contenuto-uffici'),form=document.getElementById('modulo-uffici');
+if(chooser && content && form){
+ var edit=new URLSearchParams(location.search).get('uffici')==='1';
+ function openChooser(){chooser.hidden=false;content.hidden=true;form.querySelectorAll('input[name="uffici"]').forEach(function(c){c.checked=!!selection&&selection.indexOf(c.value)>=0;});document.getElementById('annulla-scelta').hidden=!selection;}
+ function openContent(){chooser.hidden=true;content.hidden=false;showSelected();}
+ if(!selection || edit)openChooser();else openContent();
+ form.addEventListener('submit',function(e){e.preventDefault();var values=Array.from(form.querySelectorAll('input[name="uffici"]:checked')).map(function(x){return x.value;});var error=document.getElementById('errore-uffici');if(!values.length){error.hidden=false;return;}error.hidden=true;selection=values;try{localStorage.setItem(KEY,JSON.stringify(values));}catch(e){memory=true;}if(memory){var msg=document.createElement('p');msg.className='note';msg.textContent='Il browser non consente di salvare la scelta: potresti doverla ripetere alla prossima visita.';content.prepend(msg);}try{history.replaceState(null,'',location.pathname);}catch(e){}openContent();content.querySelector('h1').focus({preventScroll:true});});
+ document.getElementById('annulla-scelta').addEventListener('click',function(){try{history.replaceState(null,'',location.pathname);}catch(e){}openContent();});
+ var heading=content.querySelector('h1');if(heading)heading.setAttribute('tabindex','-1');
+}else showSelected();
+})();

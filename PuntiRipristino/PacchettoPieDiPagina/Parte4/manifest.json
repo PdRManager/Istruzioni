@@ -1,0 +1,24 @@
+{
+  "file": {
+    "guida-completa/ufficio-buste.html": {
+      "prima": "36aa57c7073bf88c54bd3dd9a98a1274a32f5524fd53a9c8c8b4af173f0c12f4",
+      "dopo": "c5153be1cb5d5c32f38fa0552d6fa6b302104dd0666730c121d585ad1382337f"
+    },
+    "guida-completa/ufficio-coordinamento.html": {
+      "prima": "467d6ea69bb858ed8e6b636519ddbe3d274eb16a57c549b318a9db01e9d29c91",
+      "dopo": "de422ecec0ee35f8d983e747430058f572c8119e627cb7d9e3327943e0a57e1f"
+    },
+    "guida-completa/ufficio-lavoro.html": {
+      "prima": "d9a4f4c2464dfe306ee52e7090d7b4d870a29f7b8e719013846499e7bba4b418",
+      "dopo": "5b1bc532c393694b22828c42669414d885b48b47812f92d1a3e8d9a0383b1908"
+    },
+    "stile-v2.css": {
+      "prima": "71aef150c18a873dabe4cc689e58aecf040909d61d37ce7c65c60c4366fe8e9d",
+      "dopo": "a1c8ecb7cc495ff56d44521d03040ae0928bbd41cb6c455d67dff8d8cca70466"
+    },
+    "guida-completa/tema-v2.css": {
+      "prima": "529342dbbed31c9cc12ec74c94b73b64735783d7e26982c6b87673cecefee5f3",
+      "dopo": "99cce409a3f8cc4908e6c5c16a31992f1049f00a9741a11b5939222e49c4797d"
+    }
+  }
+}

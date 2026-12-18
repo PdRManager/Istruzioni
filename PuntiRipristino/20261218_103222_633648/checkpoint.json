@@ -1,0 +1,39 @@
+{
+  "progetto": "F:\\Progetti\\.Software\\PdR\\PdR-SoftwareBustePaghe-V3.2_ChatGPT\\SitoIstruzioni_V2",
+  "creato": "2026-12-18T10:32:22.633877",
+  "file": {
+    "guida-completa/schermata-lavori.html": {
+      "prima": "0ba5e0126f3baf58102ec95db71a74bfdd40941744245855e84f31bb549bccfa",
+      "dopo": "2eb9c50bfcf3b8a141d13ba16e33030336786f771ef3d7677d463e6122bde826"
+    },
+    "guida-completa/schermata-ragazzi.html": {
+      "prima": "b96df1ad765119efa5f73b6ff97e17065411bf04e7cb59cb88748f0b25648c49",
+      "dopo": "f3cbe0783114aaa7452572ea5fab25cc9f6dd0fb06ea96d0f52f86c6f4ab5224"
+    },
+    "guida-completa/schermata-sincronia.html": {
+      "prima": "5a3b5f256cdf1dc6181da2baa678ac898b262133340fc78552544aefb3260e48",
+      "dopo": "3d4c17eff0228ef756d9049db7fed349de5dd9a0e14dec93aaa1238a7f663012"
+    },
+    "guida-completa/schermata-utenti.html": {
+      "prima": "5b1d752d91e80ec481ed134b85cf60fe46eaa9836f0bc73bee84dd75ffe666d7",
+      "dopo": "79f544a443bc582844969357888a7b29336fa3897568431351f9a28aae35c3ae"
+    },
+    "guida-completa/schermate.html": {
+      "prima": "5885ef92b2652d6cef91d7f7de4a079479749f5e45fd962a561293b55b7fc5af",
+      "dopo": "e7356cca4b012897f9ae02aab6050804e78fe03113d4985455e3b47010d70aa6"
+    },
+    "guida-completa/stampe.html": {
+      "prima": "e7982418f94f76c92a6d6d7480f28994a27fe1c1747c978e4e67f9907866833c",
+      "dopo": "44ea50763ba2bc542c5387866a23dd5def81f78e20891935b182b0b829d5b484"
+    },
+    "guida-completa/uffici.html": {
+      "prima": "6d0fe8f6ba5fb75faf9e984a85cc81687595e33bec95d280141e85c4bb8e4d52",
+      "dopo": "e0c60a0541cf2dee557056ece7f36f483b35d23f1882dc90e54c987964cefee5"
+    },
+    "guida-completa/ufficio-banca.html": {
+      "prima": "4c53a0ab91a54ff2d48bee77b71a116794fdeb26d9a54bbbca6c4a07d744fbcc",
+      "dopo": "de03589f7d3d83a9c46778b79575724ac63a313322a8ae4f35263dbbaee857ac"
+    }
+  },
+  "dati": []
+}

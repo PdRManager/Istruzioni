@@ -1,0 +1,99 @@
+{
+  "progetto": "F:\\Progetti\\.Software\\PdR\\PdR-SoftwareBustePaghe-V3.2_ChatGPT\\SitoIstruzioni_V2",
+  "creato": "2026-12-18T10:19:28.397802",
+  "file": {
+    "guida-completa/tema-v2.css": {
+      "prima": null,
+      "dopo": "117d05a53be75cb09e5c4341822ba138d55603785290003251ad81106208d9ae"
+    },
+    "guida-completa/domande.html": {
+      "prima": "ec1c6ec6d8f452d8bfe6bb4b36829838d56501864f84db8a883e1458b93a4e0c",
+      "dopo": "b2ed141cdd12e8e1d6e00cd0ca607bc942fdf0c5a2882a17df10f86cbdac4cb3"
+    },
+    "guida-completa/guida.html": {
+      "prima": "3c183f565ec4ee39d32b18aa44f54e48ed1bfda5c03ad3f8c87ca11363c3d559",
+      "dopo": "1abac731bc4bcd9db4f9cf070e58844232ac694fe185873f04e2d5f6ff6a9195"
+    },
+    "guida-completa/index.html": {
+      "prima": "f98cefb6959b1362bda1d73337b980eec4f31bbbe7c149a48ad08359aef12b9b",
+      "dopo": "19a6fdfc948275525c8927054329904aa551b390e693cd708d8304c02df2a94a"
+    },
+    "guida-completa/rete.html": {
+      "prima": "fc3a1b00e8a1abf38fe52ffc57de0c5188717865f385e1c723a9c471615c298f",
+      "dopo": "60aaba53dc9dd9182c04f39b6b86cb2f01fb81cf27848c447ab9b949ca530adf"
+    },
+    "guida-completa/ruoli.html": {
+      "prima": "6e401d5c8c22fbd1a75368686e908dce97f5420cbcfceee33dd694da67925167",
+      "dopo": "4c5174e2c603d07d551741e3418eb81f4f3ee495f7c6d4b0b4dec36b26fd9f55"
+    },
+    "guida-completa/schermata-animatori.html": {
+      "prima": "c5330d52bced08247c979879c87ba8bce3314875127a376ec41744af11369f4e",
+      "dopo": "7f26cb8296b4b051d6fc7720845f0cb341958bad79d800982149b0e15b8ff730"
+    },
+    "guida-completa/schermata-aziende.html": {
+      "prima": "b7486e88d8dd81bebc8f2fce81ffe006c82f1b4b5a21e98500529030d6cd9732",
+      "dopo": "70ac397c5ec9a875d995cedf631728bed05f97dce9e01dee372f07d6bbb39cf2"
+    },
+    "guida-completa/schermata-buste.html": {
+      "prima": "b099a707eec26958bd212380ddf4c986ad2fb1fcf12e6e765dbfdc4794761589",
+      "dopo": "92ae04a523edfa601ba5ef30acad1965b276bd00087956f5af336368267d1d8e"
+    },
+    "guida-completa/schermata-contatti.html": {
+      "prima": "231dbbc8bf337bbaeebf0239097d298cbb5cd082dea80557593ce53ba3614b95",
+      "dopo": "1d676da4e260fd0f16e71b3103c7a023f97e439a8bac7351708b0ddbcf1dbb3f"
+    },
+    "guida-completa/schermata-conti.html": {
+      "prima": "417da5b1bc2b3740602979171291e72c99ea14c9dbb70c5182fa5c0b1099ca5f",
+      "dopo": "d7a53804df0ca327805113a52395de03a6eea31ebf2896fa8a16ae07e7b27a9b"
+    },
+    "guida-completa/schermata-happycard.html": {
+      "prima": "deee871e23cfacc8ea53ff852bcdb6305a7b2b5120b089c06ee1a6ad346bff3f",
+      "dopo": "b0799ea79bd3f5869ed7c5f5b3d8fed9266471c51564b5f35472d1da881e33c1"
+    },
+    "guida-completa/schermata-lavori.html": {
+      "prima": "7c73e4b3dbcb99d07e88c331811958a2acb60d220e23a9e2a89d70fdb9e43287",
+      "dopo": "dffcd2b13dc154251abf3c4b9666c8192eaaedb06fb19e460d85fcdf3ebcca15"
+    },
+    "guida-completa/schermata-ragazzi.html": {
+      "prima": "9a903c7889c1bd0f6cc51adecf7e2236cc004cac92393ce7741b743b5e8c67f7",
+      "dopo": "e9ca714daa5613e3cb019600c956ba565f9c5a313f57056454e8c348ede3ee04"
+    },
+    "guida-completa/schermata-sincronia.html": {
+      "prima": "d0be762be3caa8f3b926182cb93cae9a158e571581095c69e054e3475412ae04",
+      "dopo": "9a26d0ed892e6550b4a30568cc572049e4460a62d6db08e3e763569898745607"
+    },
+    "guida-completa/schermata-utenti.html": {
+      "prima": "52f09c9e74dda7b22fa17d86274eca19e86a1ddc1ac2ab37fe68849b811d04d2",
+      "dopo": "ba20a6fcefde3a419bb350847259d9da78b6b174b4d894367e23c6f461c70ee8"
+    },
+    "guida-completa/schermate.html": {
+      "prima": "3c4dd0df7f5cfbc8c3290d93103cddad99c73b2a5a71c685af032174d0d88247",
+      "dopo": "5d54edcd758e3af8977d3400e4452d2c26291a93b40b8a2d38253c24e4694f50"
+    },
+    "guida-completa/stampe.html": {
+      "prima": "8b49d77398fa1e89dc8a431fc651544a3ef618a61ecc8c99ddfea3bbd7bb556b",
+      "dopo": "91cbd4476295784f987cf71bc426ae394daba6e4fdf148fc7df82fe5a0027603"
+    },
+    "guida-completa/uffici.html": {
+      "prima": "511ebcf9ddf16b7122b7e1d967f0634da1fd4adab9f079bba1efe4117696292d",
+      "dopo": "3964e246922772b2a276fe5f1d97fc4f00ce0037004c3f63428b834702d96835"
+    },
+    "guida-completa/ufficio-banca.html": {
+      "prima": "a8eea255cf38c81002651792aeeda9e3bb3698beb6ede86ca2f81cd580758e4d",
+      "dopo": "2bfaf0f90dbe97d03638a65f808b066e0de4ca854195056b97fec45f15892e93"
+    },
+    "guida-completa/ufficio-buste.html": {
+      "prima": "93a3ac53a5ff4c39665f30fc9b30353ceb0fd94cf327d94cbb895e0e2ccf0894",
+      "dopo": "38bb77e165d9357b37d6c33e54bc1a4517e3d64898fa9462670423b19fca6dca"
+    },
+    "guida-completa/ufficio-coordinamento.html": {
+      "prima": "eca1f9287445ee0541912d283eeda3ba5f005f56743f5dfeb53c617737b13c80",
+      "dopo": "d5749a93f8d7e80fb60b2bf828766646fe27bbb1d0f3e34d19fb5694bce3dc95"
+    },
+    "guida-completa/ufficio-lavoro.html": {
+      "prima": "6d105010283a20b149fa6965545019a693d32f15cacd53cbae818b2d0d2962f8",
+      "dopo": "a95bdd721176e7c21bcc71fd22b6693be2711fa072a7bc0acba0c6a8eb774c7e"
+    }
+  },
+  "dati": []
+}

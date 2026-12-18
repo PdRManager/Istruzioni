@@ -1,0 +1,39 @@
+{
+  "progetto": "F:\\Progetti\\.Software\\PdR\\PdR-SoftwareBustePaghe-V3.2_ChatGPT\\SitoIstruzioni_V2",
+  "creato": "2026-12-18T10:37:48.620631",
+  "file": {
+    "guida-completa/domande.html": {
+      "prima": "9e72c9e888e81ec71064d52f3328de5564b1a945735f0412df2b80b1f096cd1d",
+      "dopo": "c28841901addc2b7945ccb6e907a64a1d4fff2af95e5301bb230dafc3932432d"
+    },
+    "guida-completa/guida.html": {
+      "prima": "6e6c4db7a70e09e5d7039894257e17e445f7050fe930eda5a6fdb1c876c52550",
+      "dopo": "3a6f16e5f1b077fcb8e20bfcf49b577984f79544acd0f10272c33264286a1217"
+    },
+    "guida-completa/index.html": {
+      "prima": "7f81c68d17c65e55cb251e590b9aace01eeeb511018ab8c6250ec12a81abc065",
+      "dopo": "c7f84caedded770c923e13788212633432bfc0a46d9642e154b389c6c78f0ef8"
+    },
+    "guida-completa/rete.html": {
+      "prima": "a2475540d07ab1e07cdf183b07d2d2c0c887b837bb6d3c3df6be2f4a3399e219",
+      "dopo": "e947edd0acd3eb71ad584446b73366008048fd6dcfb7545a23ecf8129424e23a"
+    },
+    "guida-completa/ruoli.html": {
+      "prima": "d3068836cf5708c9a84c1b1aa1ac56a9a564703f5172d35b6d0b2fe7c6485c70",
+      "dopo": "782555951c8ec63ab40e44a96e0e54acf9500709278f3891b6f501cc30189f43"
+    },
+    "guida-completa/schermata-animatori.html": {
+      "prima": "23d9a537cf14126f5b0fe242677e31b49e788a6071c68c98df117583e04f9341",
+      "dopo": "5270a0216ac8376aa051d886dbf5f2248f8ad00d3c3751238ba9a503ac89c94d"
+    },
+    "guida-completa/schermata-aziende.html": {
+      "prima": "77b020a8d425e2dab6039aa49ef1992f863f5c1eee98d1f1442c7da950e0630e",
+      "dopo": "7894e94ac080311457aa4e159b1d6d5eb905b28b4d74e64ec2d4055d59605e6e"
+    },
+    "guida-completa/schermata-buste.html": {
+      "prima": "6fec06ab1f881eb47dec18c182288e8e6e6ab6cd09e588ee01909508a9dde54b",
+      "dopo": "c53a78f0a485835f93c2ce5974cb8d197df9fbb4cca5200de8d74e208da43eb3"
+    }
+  },
+  "dati": []
+}

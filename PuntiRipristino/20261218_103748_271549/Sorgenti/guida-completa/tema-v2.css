@@ -1,0 +1,45 @@
+/* Tema coordinato con la guida rapida V2 */
+:root { color-scheme: light; --sfondo:#f4f7fb; --carta:#fff; --riga-alt:#f4f7fb; --bordo:#d9e3ed; --testo:#172b45; --testo-tenue:#536b81; --accento:#195ca5; --selezione:#e8f1fb; --intestazione:#123d70; --intestazione-testo:#fff; --giallo-fondo:#fff7e5; --giallo-testo:#745212; --buono-fondo:#e9f6ef; --buono-testo:#17633b; --verde:#195ca5; --verde-scuro:#124b85; --gradiente:#195ca5; --ombra:0 4px 18px #204a7410; --ombra-alta:0 8px 20px #204a7420; --raggio:16px; --colonna:1080px; }
+body { font-family:system-ui,-apple-system,'Segoe UI',sans-serif; line-height:1.55; }
+h1,h2,h3 { letter-spacing:-.03em; }
+.barra { background:#123d70; border:0; backdrop-filter:none; }
+.barra .dentro { padding:12px 18px; }
+.marchio { color:white; }
+.marchio .segno { background:#fff; color:#123d70; box-shadow:none; }
+.barra nav a { color:#e7f0fa; }
+.barra nav a:hover, .barra nav a[aria-current] { background:#e8f1fb; color:#123d70; }
+.barra nav a.ritorno-rapido { background:#fff; color:#123d70; font-weight:800; }
+.cappello { background:#f4f7fb; color:#172b45; padding:36px 20px 30px; text-align:left; }
+.cappello::after { display:none; }
+.cappello > * { max-width:1080px; margin-left:auto; margin-right:auto; }
+.cappello .briciole { color:#315d8c; opacity:1; margin:0 auto 18px; }
+.cappello .briciole a { color:#315d8c; }
+.cappello .occhiello { color:#2767a7; opacity:1; letter-spacing:.1em; margin:0 auto 8px; }
+.cappello h1,.cappello .grande { font-size:clamp(2rem,4vw,3.2rem); margin:0 auto; }
+.cappello .guida { color:#4d6176; opacity:1; margin:12px auto 0; max-width:1080px; }
+.cappello .icona-grande { display:none; }
+.cappello .loghi { justify-content:flex-start; margin:0 auto 20px; }
+.cappello .bottoni { justify-content:flex-start; max-width:1080px; margin:20px auto 0; }
+.cappello .finestra { margin:24px auto 0; max-width:1080px; }
+.bottone,.bottone.vuoto { background:#195ca5; border:1px solid #195ca5; color:#fff; box-shadow:none; }
+.bottone:hover,.bottone.vuoto:hover { background:#124b85; }
+.blocco { margin:40px 0; }
+.blocco > h2 { font-size:clamp(1.35rem,2.4vw,1.8rem); }
+.carta,.tessera,.ufficio-carta,.domanda,.finestra { box-shadow:0 4px 18px #204a7410; border-color:#d9e3ed; }
+.tessera:hover,.ufficio-carta:hover { box-shadow:0 8px 20px #204a7420; border-color:#397bbd; }
+.occhiello { letter-spacing:.1em; }
+.chiamata { background:#e8f1fb; color:#172b45; box-shadow:none; }
+.chiamata p,.chiamata h2 { color:#172b45; }
+footer { background:#123d70; color:#e7f0fa; }
+a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #f5a623; outline-offset:3px; }
+@media(max-width:640px) { .barra .dentro { flex-wrap:wrap; gap:5px; } .barra nav { width:100%; margin-left:0; padding-bottom:3px; } .cappello { padding:26px 18px 22px; } .blocco { margin:30px 0; } }
+
+/* Navigazione e piè di pagina condivisi da tutto il sito */
+.site-header{position:sticky;top:0;z-index:20;background:#123d70;color:#fff}.site-header-inner{max-width:1080px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:18px}.site-brand{display:flex;align-items:center;gap:9px;white-space:nowrap;color:#fff!important;text-decoration:none;font-size:18px;font-weight:800}.site-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff;color:#123d70;font-size:13px;font-weight:800}.site-nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:thin}.site-nav a{color:#fff!important;text-decoration:none;white-space:nowrap;padding:8px 10px;border-radius:9px;font-size:14px;font-weight:650}.site-nav a:hover,.site-nav a:focus-visible{background:#e8f1fb;color:#123d70!important}.site-footer{background:#123d70!important;color:#fff!important;border:0;margin-top:24px;padding:38px 0!important}.site-footer-inner{max-width:1080px;margin:auto;padding:0 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.site-footer strong{display:block;color:#fff;font-size:15px;margin-bottom:8px}.site-footer p,.site-footer a,.site-footer small{display:block;color:#edf5ff!important;opacity:1;font-size:14px;line-height:1.55;margin:5px 0;text-decoration:none}.site-footer a:hover{text-decoration:underline;color:#fff!important}.site-footer-inner p{max-width:25ch}
+@media(max-width:760px){.site-header-inner{flex-wrap:wrap;gap:5px}.site-nav{width:100%;margin:0}.site-footer-inner{grid-template-columns:repeat(2,1fr)}}@media(max-width:440px){.site-footer-inner{grid-template-columns:1fr 1fr;gap:18px}}
+
+/* Scelta degli uffici e preferenze di consultazione */
+[hidden]{display:none!important}.scelta-griglia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.selezione-uffici fieldset{border:0;padding:0;margin:0}.selezione-uffici legend{font-weight:750;margin:0 0 12px}.scelta-ufficio{display:flex;align-items:center;gap:14px;padding:20px;background:#fff;border:1px solid #d9e3ed;border-radius:14px;cursor:pointer;box-shadow:0 4px 18px #204a7410}.scelta-ufficio:has(input:checked){border-color:#195ca5;background:#e8f1fb}.scelta-ufficio input{width:21px;height:21px;accent-color:#195ca5;flex:none}.scelta-ufficio strong,.scelta-ufficio small{display:block}.scelta-ufficio small{color:#536b81;font-size:.9rem}.errore-uffici{color:#a12727;font-weight:700}.site-nav a.cambia-uffici{border:1px solid #a8c8e8;margin-left:5px}.selezione-uffici button{cursor:pointer;font:inherit}.selezione-uffici button:focus-visible,.scelta-ufficio input:focus-visible{outline:3px solid #f5a623;outline-offset:3px}@media(max-width:650px){.scelta-griglia{grid-template-columns:1fr}.scelta-ufficio{padding:16px}}
+
+/* Il piè di pagina resta in fondo anche quando il contenuto è breve. */
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}.site-footer{margin-top:auto!important;flex-shrink:0}

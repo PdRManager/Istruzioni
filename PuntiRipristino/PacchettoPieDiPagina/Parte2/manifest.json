@@ -1,0 +1,36 @@
+{
+  "file": {
+    "guida-completa/rete.html": {
+      "prima": "0a6bebde7d48a0848fa8fcba0a8f6722240f8e8c0ac10e32b4bb3e5e1754224c",
+      "dopo": "a2475540d07ab1e07cdf183b07d2d2c0c887b837bb6d3c3df6be2f4a3399e219"
+    },
+    "guida-completa/ruoli.html": {
+      "prima": "a58453a647315dff7ae3b13caf92d932962d32e1db5cf0c3a388c66349a4e730",
+      "dopo": "d3068836cf5708c9a84c1b1aa1ac56a9a564703f5172d35b6d0b2fe7c6485c70"
+    },
+    "guida-completa/schermata-animatori.html": {
+      "prima": "93da55d74fa45dd3d85455effbf2631d495381ee67e7f0ae3a9b9e8a2eb17ba5",
+      "dopo": "23d9a537cf14126f5b0fe242677e31b49e788a6071c68c98df117583e04f9341"
+    },
+    "guida-completa/schermata-aziende.html": {
+      "prima": "c566bdef86a52546a6434c870f493917a16008d03e3e63b88943e1583027d843",
+      "dopo": "77b020a8d425e2dab6039aa49ef1992f863f5c1eee98d1f1442c7da950e0630e"
+    },
+    "guida-completa/schermata-buste.html": {
+      "prima": "68c6ecbc109bec14ec5e742fff7ab886ab6b6831a96ceeb0ecba5aaf0cc16385",
+      "dopo": "6fec06ab1f881eb47dec18c182288e8e6e6ab6cd09e588ee01909508a9dde54b"
+    },
+    "guida-completa/schermata-contatti.html": {
+      "prima": "a8a590b0d9b678ae60ee529e6d049132ac844e83d0c3ae3f74d4cd2d23a32cc4",
+      "dopo": "6f60622670ba96c72cb5e48c06ee390c302d0bffd3c63eb43953d5da618f22b9"
+    },
+    "guida-completa/schermata-conti.html": {
+      "prima": "879870014f5167e9cb6cfe714e4bdd7ca40ae8bd4012c9edaf055033addcf1ab",
+      "dopo": "c0988c87fe6354215d7337c48f5515814b50e8ce6b827c29f328ae52c4786eb6"
+    },
+    "guida-completa/schermata-happycard.html": {
+      "prima": "0a8645c98a7e8264e2eaefde1978be24b568d88e29bc3e53370dadd9811c304f",
+      "dopo": "4ce2adf8540ac8a693dd263beee7ac2a2f9f5d6419d309f4a103f1e50c637592"
+    }
+  }
+}

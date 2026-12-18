@@ -6,6 +6,16 @@ var map={conti:['banca'],lavori:['lavoro','buste'],buste:['buste'],ragazzi:['lav
 var selection=null, memory=false;
 try { var raw=localStorage.getItem(KEY); if(raw){var parsed=JSON.parse(raw);if(Array.isArray(parsed)){selection=parsed.filter(function(v,i){return valid.indexOf(v)>=0 && parsed.indexOf(v)===i;});if(!selection.length)selection=null;}} }catch(e){}
 var sub=/\/guida-completa\//.test(location.pathname), home=(sub?'../':'')+'index.html';
+// La pagina di dettaglio eredita la sezione corrispondente nella barra.
+var pagina=location.pathname.split('/').pop() || 'index.html';
+var sezione='index.html';
+if (/^schermata-/.test(pagina) || pagina==='schermate.html') sezione='schermate.html';
+else if (['stampe.html','ruoli.html','rete.html','domande.html','guida.html'].indexOf(pagina)>=0) sezione=pagina;
+document.querySelectorAll('.site-nav a').forEach(function(link){
+ var href=link.getAttribute('href')||'';
+ var destinazione=href.split('?')[0].split('/').pop();
+ if(destinazione===sezione) link.setAttribute('aria-current','page');
+});
 var nav=document.querySelector('.site-nav');
 if(nav){var change=document.createElement('a');change.href=home+'?uffici=1';change.textContent='Cambia uffici';change.className='cambia-uffici';nav.appendChild(change);}
 function showSelected(){

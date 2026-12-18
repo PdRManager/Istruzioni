@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5fa8">
+<meta name="description" content="Come i tre computer di PdRManager si allineano da soli sulla rete locale, e che cosa succede quando uno è spento.">
+<title>I tre computer — PdRManager</title>
+<link rel="stylesheet" href="stile.css?v=caf71085">
+<link rel="stylesheet" href="uffici.css?v=5f7745277f">
+<link rel="stylesheet" href="tema-v2.css?v=2">
+</head><body>
+<header class="site-header"><div class="site-header-inner"><a class="site-brand" href="../index.html"><span class="site-mark">PdR</span> PdRManager</a><nav class="site-nav" aria-label="Navigazione principale"><a href="../index.html">Uffici</a><a href="../guida-completa/schermate.html">Schermate</a><a href="../guida-completa/stampe.html">Stampe</a><a href="../guida-completa/ruoli.html">Ruoli</a><a href="../guida-completa/rete.html">Rete</a><a href="../guida-completa/domande.html">Domande</a><a href="../guida-completa/guida.html">Guide PDF</a></nav></div></header>
+<header class="cappello"><p class="briciole"><a href="../index.html">Home</a> › I tre computer</p><p class="occhiello">La sincronizzazione</p><span class="icona-grande">🔄</span><h1>I tre computer</h1><p class="guida">Ogni computer ha la sua copia del database e si annuncia sulla rete locale. Le modifiche si scambiano da sole: non c&#x27;è un computer principale, e se uno è spento gli altri continuano a lavorare.</p></header>
+<main><section class="blocco rivela"><p class="occhiello">Chi c&#x27;è in rete</p><h2>Tre banchi, tre copie degli stessi dati</h2><div class="passaggi"><div><span class="icona">🏦</span><h3>Banca</h3><p>conti correnti e HappyCard</p></div><div><span class="icona">💶</span><h3>Ufficio buste paghe</h3><p>lavori del giorno ed emissione delle buste</p></div><div><span class="icona">📋</span><h3>Ufficio del lavoro</h3><p>lavori del giorno, ragazzi, aziende e animatori</p></div></div></section><section class="blocco rivela"><p class="occhiello">Solo rete locale</p><h2>Come si parlano</h2><p>Non serve internet: basta che i computer siano sulla stessa rete locale. Ognuno annuncia sé stesso e si scambia con gli altri solo quello che è cambiato; quando uno spento torna acceso, si riallinea da sé.</p><p>Se la stessa persona viene cambiata su due computer prima che si parlino, il disaccordo compare nella scheda Sincronizzazione e si sceglie quale versione tenere.</p><div class="finestra rivela"><div class="cornice"><span class="pallino"></span><span class="pallino"></span><span class="pallino"></span><span class="nome">PdRManager — Sincronizzazione</span></div><a href="immagini/schermata_sincronia.png" data-lente="PdRManager — Sincronizzazione"><img src="immagini/schermata_sincronia.png" width="1500" height="558" loading="lazy" alt="PdRManager — Sincronizzazione"></a></div><div class="richiamo avviso"><strong>Da sapere:</strong> Chiunque sia su quella rete con questo programma può sincronizzarsi: non c&#x27;è nessun codice da passare. Finché la rete è quella di casa nostra va bene; se un giorno si aprisse agli ospiti, è il primo punto da rimettere in discussione.</div></section><section class="blocco rivela"><p class="occhiello">Da zero</p><h2>Mettere in piedi un computer nuovo</h2><ol class="passi"><li>Dal computer che ha i dati si esporta una copia iniziale.</li><li>Sul computer nuovo si apre il programma e si carica quella copia al primo avvio.</li><li>Si entra con gli utenti e le password di provenienza: gli accessi viaggiano con tutto il resto.</li></ol><div class="richiamo avviso"><strong>Attenzione:</strong> Il file dei dati veri delle famiglie non si copia e non si sincronizza: sta solo sul computer del coordinamento. Sugli altri quei dati non esistono.</div></section></main>
+<footer class="site-footer"><div class="site-footer-inner"><div><strong>PdRManager</strong><p>Le istruzioni per il Paese dei Ragazzi.</p></div><div><strong>Trova quello che cerchi</strong><a href="../index.html">Scegli il tuo ufficio</a><a href="../guida-completa/schermate.html">Le schermate</a><a href="../guida-completa/stampe.html">Le stampe</a></div><div><strong>Per approfondire</strong><a href="../guida-completa/rete.html">Rete e scambio dati</a><a href="../guida-completa/domande.html">Domande frequenti</a><a href="../guida-completa/guida.html">Guide PDF</a></div><div><strong>Il Paese dei Ragazzi</strong><p>Gruppo ALBORA</p></div></div></footer>
+<script>
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var pezzi = document.querySelectorAll('.rivela');
+  if (!('IntersectionObserver' in window)) {
+    pezzi.forEach(function (p) { p.classList.add('dentro'); });
+    return;
+  }
+  var guarda = new IntersectionObserver(function (viste) {
+    viste.forEach(function (vista) {
+      if (vista.isIntersecting) {
+        vista.target.classList.add('dentro');
+        guarda.unobserve(vista.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  pezzi.forEach(function (p) { guarda.observe(p); });
+});
+
+/* La lente. I collegamenti restano collegamenti veri al file dell'immagine:
+   qui si ferma il clic e la si apre sopra la pagina. Con il JavaScript spento
+   non succede niente di male — si apre il file, come prima. */
+addEventListener('DOMContentLoaded', function () {
+  var apribili = [].slice.call(document.querySelectorAll('a[data-lente]'));
+  if (!apribili.length) return;
+
+  var lente = document.createElement('div');
+  lente.className = 'lente' + (apribili.length < 2 ? ' sola' : '');
+  lente.setAttribute('role', 'dialog');
+  lente.setAttribute('aria-modal', 'true');
+  lente.innerHTML =
+    '<button class="chiudi" aria-label="Chiudi">\u00d7</button>' +
+    '<button class="prima" aria-label="Immagine precedente">\u2039</button>' +
+    '<button class="dopo" aria-label="Immagine successiva">\u203a</button>' +
+    '<div class="telaio"><img alt=""></div>' +
+    '<p class="didascalia"></p>';
+  /* Le misure del riquadro esterno gliele diamo qui, oltre che nel foglio di
+     stile: se quello non arrivasse — vecchio in cache, o non caricato — una
+     lente senza regole sarebbe un riquadro qualunque in fondo alla pagina,
+     con l'immagine grande appiccicata sotto a tutto. Così, comunque vada,
+     resta sopra la pagina e si chiude. */
+  var fisso = { position: 'fixed', top: '0', right: '0', bottom: '0',
+                left: '0', width: '100%', height: '100%', zIndex: '60',
+                display: 'none', background: 'rgba(9,14,22,.88)' };
+  for (var misura in fisso) lente.style[misura] = fisso[misura];
+  document.body.appendChild(lente);
+
+  var figura = lente.querySelector('img');
+  var didascalia = lente.querySelector('.didascalia');
+  var quale = 0, tornare = null;
+
+  function mostra(indice) {
+    quale = (indice + apribili.length) % apribili.length;
+    var collegamento = apribili[quale];
+    var nome = collegamento.getAttribute('data-lente') || '';
+    figura.src = collegamento.getAttribute('href');
+    figura.alt = nome;
+    didascalia.innerHTML = '';
+    didascalia.appendChild(document.createTextNode(nome));
+    var aiuto = document.createElement('small');
+    aiuto.textContent = apribili.length > 1
+      ? 'Clicca l\'immagine per ingrandirla · frecce per scorrere · Esc per chiudere'
+      : 'Clicca l\'immagine per ingrandirla · Esc per chiudere';
+    didascalia.appendChild(aiuto);
+    lente.classList.remove('ingrandita');
+    lente.querySelector('.telaio').scrollTop = 0;
+  }
+  function apri(indice) {
+    tornare = document.activeElement;
+    mostra(indice);
+    lente.classList.add('aperta');
+    lente.style.display = 'block';   /* lo stile scritto qui batte il foglio */
+    document.body.classList.add('fermo');
+    lente.querySelector('.chiudi').focus();
+  }
+  function chiudi() {
+    lente.classList.remove('aperta');
+    lente.style.display = 'none';
+    document.body.classList.remove('fermo');
+    figura.removeAttribute('src');
+    if (tornare && tornare.focus) tornare.focus();
+  }
+
+  apribili.forEach(function (collegamento, indice) {
+    collegamento.addEventListener('click', function (evento) {
+      evento.preventDefault();
+      apri(indice);
+    });
+  });
+  lente.addEventListener('click', function (evento) {
+    if (evento.target === lente ||
+        evento.target.classList.contains('telaio')) chiudi();
+  });
+  lente.querySelector('.chiudi').addEventListener('click', chiudi);
+  lente.querySelector('.prima').addEventListener('click', function () {
+    mostra(quale - 1);
+  });
+  lente.querySelector('.dopo').addEventListener('click', function () {
+    mostra(quale + 1);
+  });
+  figura.addEventListener('click', function () {
+    lente.classList.toggle('ingrandita');
+  });
+  addEventListener('keydown', function (evento) {
+    if (!lente.classList.contains('aperta')) return;
+    if (evento.key === 'Escape') chiudi();
+    else if (evento.key === 'ArrowLeft') mostra(quale - 1);
+    else if (evento.key === 'ArrowRight') mostra(quale + 1);
+  });
+});
+</script>
+<script src="../preferenze-uffici.js?v=3"></script></body></html>

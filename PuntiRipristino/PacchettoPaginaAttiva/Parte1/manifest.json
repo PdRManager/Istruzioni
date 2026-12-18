@@ -1,0 +1,36 @@
+{
+  "file": {
+    "preferenze-uffici.js": {
+      "prima": "e14c95bfdf12e3a940fdb9734a3daf28ae4dbfa9f1088d9296339adf738e2f95",
+      "dopo": "02cfd9b69c491b183a76fb2fd85307c78fca761b005109a1fb50d66efc8f30d6"
+    },
+    "stile-v2.css": {
+      "prima": "a1c8ecb7cc495ff56d44521d03040ae0928bbd41cb6c455d67dff8d8cca70466",
+      "dopo": "27a3d464b5a21c15f33fdff1fbfe685d21f0b259b5379aec036527f36623141a"
+    },
+    "guida-completa/tema-v2.css": {
+      "prima": "99cce409a3f8cc4908e6c5c16a31992f1049f00a9741a11b5939222e49c4797d",
+      "dopo": "a4828d9a62f15232933aca612c0791787320ee10d3ac492a55e6f88758b78613"
+    },
+    "banca.html": {
+      "prima": "b801738614d3d682987e2d1605d6f60d07b4ce63a5b65d63e88088261121f7ae",
+      "dopo": "27fd80871fbac72d1d6e259cd0c92af4f0a37be8759d85129f059c17963462c4"
+    },
+    "buste.html": {
+      "prima": "99f8f6c142282e3f2004da2ca64967e74e40337fecaf79632c97798da793fadc",
+      "dopo": "87379df7cc6f9599d128b1d497c15c6a937dcf9ae5166866017d0967707ae7fe"
+    },
+    "coordinamento.html": {
+      "prima": "b1426622b9948fbe0d26f7c11f906edac86e646333b2897a932d35ea81cef3c3",
+      "dopo": "26a1affc12fb829ce94c1f2954a1ad80a4836f19decb6f86bc8311448f938919"
+    },
+    "index.html": {
+      "prima": "a4b4e08cd736812fbde2407795570a96cbe5406061815f12939077c5190a8740",
+      "dopo": "de2085244474484b78776c5ceb4d8ce6cc4ca1b22ef3eaee9eb92dbce34a5cc6"
+    },
+    "lavoro.html": {
+      "prima": "91058ed924dcca38ad71efd38fb447ae808dd4219d4e68b6ed868b04f8c92faa",
+      "dopo": "df19b7c251b2f18a90fbee36875e2cf5d48e056cf599c3dbfdc7d7116215cf71"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "file": {
+    "guida-completa/ufficio-banca.html": {
+      "prima": "2bfaf0f90dbe97d03638a65f808b066e0de4ca854195056b97fec45f15892e93",
+      "dopo": "8267e47494b5527f2e7e00ad5e3a8475ada516da304c7dee9e895694648dfd7e"
+    },
+    "guida-completa/stampe.html": {
+      "prima": "91cbd4476295784f987cf71bc426ae394daba6e4fdf148fc7df82fe5a0027603",
+      "dopo": "b19e7ed8c747b60638d21bed2772ffed4f5a20f23b287b51338966ddf9288b07"
+    },
+    "guida-completa/ufficio-buste.html": {
+      "prima": "38bb77e165d9357b37d6c33e54bc1a4517e3d64898fa9462670423b19fca6dca",
+      "dopo": "76b49fc5adf01da1503049313a9387e4c2faea9feb49fd26ee3cae5e5a338814"
+    },
+    "guida-completa/ufficio-coordinamento.html": {
+      "prima": "d5749a93f8d7e80fb60b2bf828766646fe27bbb1d0f3e34d19fb5694bce3dc95",
+      "dopo": "f966f53d59ef0b9202bc93f98ad209c186e205b5636d89576170d667ab59cfd0"
+    },
+    "guida-completa/uffici.html": {
+      "prima": "3964e246922772b2a276fe5f1d97fc4f00ce0037004c3f63428b834702d96835",
+      "dopo": "a031ca661707dc3151ee14d67aa51819b7f2a089215468f5d4abf87321e0fe29"
+    },
+    "stile-v2.css": {
+      "prima": "118b0dfa7be93e69be37d2bad38893af8aa2ba83142c19962303e5b2e4e284e1",
+      "dopo": "822d84db1cfaa024ebd2fc63ff2608da56ff003e3d04b51f92f58bc3451a8007"
+    },
+    "guida-completa/ufficio-lavoro.html": {
+      "prima": "a95bdd721176e7c21bcc71fd22b6693be2711fa072a7bc0acba0c6a8eb774c7e",
+      "dopo": "a2e593c0099018f0643686b5637d40fdea0ce5175f14fb4c4a396249fdf32301"
+    },
+    "guida-completa/tema-v2.css": {
+      "prima": "117d05a53be75cb09e5c4341822ba138d55603785290003251ad81106208d9ae",
+      "dopo": "085037807fe9c1f7150c9934f2a430b30db1ef3f8f434d2b577d035c6cf0afb0"
+    }
+  }
+}

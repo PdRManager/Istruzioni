@@ -1,0 +1,31 @@
+{
+  "progetto": "F:\\Progetti\\.Software\\PdR\\PdR-SoftwareBustePaghe-V3.2_ChatGPT\\SitoIstruzioni_V2",
+  "creato": "2026-12-18T10:21:01.780837",
+  "file": {
+    "guida-completa/ufficio-lavoro.html": {
+      "prima": "6d105010283a20b149fa6965545019a693d32f15cacd53cbae818b2d0d2962f8",
+      "dopo": "a95bdd721176e7c21bcc71fd22b6693be2711fa072a7bc0acba0c6a8eb774c7e"
+    },
+    "guida-completa/ufficio-coordinamento.html": {
+      "prima": "eca1f9287445ee0541912d283eeda3ba5f005f56743f5dfeb53c617737b13c80",
+      "dopo": "d5749a93f8d7e80fb60b2bf828766646fe27bbb1d0f3e34d19fb5694bce3dc95"
+    },
+    "guida-completa/uffici.html": {
+      "prima": "511ebcf9ddf16b7122b7e1d967f0634da1fd4adab9f079bba1efe4117696292d",
+      "dopo": "3964e246922772b2a276fe5f1d97fc4f00ce0037004c3f63428b834702d96835"
+    },
+    "guida-completa/ufficio-buste.html": {
+      "prima": "93a3ac53a5ff4c39665f30fc9b30353ceb0fd94cf327d94cbb895e0e2ccf0894",
+      "dopo": "38bb77e165d9357b37d6c33e54bc1a4517e3d64898fa9462670423b19fca6dca"
+    },
+    "guida-completa/ufficio-banca.html": {
+      "prima": "a8eea255cf38c81002651792aeeda9e3bb3698beb6ede86ca2f81cd580758e4d",
+      "dopo": "2bfaf0f90dbe97d03638a65f808b066e0de4ca854195056b97fec45f15892e93"
+    },
+    "guida-completa/stampe.html": {
+      "prima": "8b49d77398fa1e89dc8a431fc651544a3ef618a61ecc8c99ddfea3bbd7bb556b",
+      "dopo": "91cbd4476295784f987cf71bc426ae394daba6e4fdf148fc7df82fe5a0027603"
+    }
+  },
+  "dati": []
+}

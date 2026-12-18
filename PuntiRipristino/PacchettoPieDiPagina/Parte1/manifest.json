@@ -1,0 +1,36 @@
+{
+  "file": {
+    "banca.html": {
+      "prima": "08f5208cfc0e3b54a3c037cfe60ca0edac94a03b91bd333fec3f10da1f420af3",
+      "dopo": "b801738614d3d682987e2d1605d6f60d07b4ce63a5b65d63e88088261121f7ae"
+    },
+    "buste.html": {
+      "prima": "d6b79aa708f5f2c05defc3531411d1023467106ef6c5d3534ff0c322d2f9bfb3",
+      "dopo": "99f8f6c142282e3f2004da2ca64967e74e40337fecaf79632c97798da793fadc"
+    },
+    "coordinamento.html": {
+      "prima": "7d244fd35093cc28aad7c64ce96a5c243fe4d978b664043a1f4d3bc9bce0ef17",
+      "dopo": "b1426622b9948fbe0d26f7c11f906edac86e646333b2897a932d35ea81cef3c3"
+    },
+    "index.html": {
+      "prima": "9d82512a877113b20e4befb35a39e489072e181d594ca62908fc96fd98a0804c",
+      "dopo": "a4b4e08cd736812fbde2407795570a96cbe5406061815f12939077c5190a8740"
+    },
+    "lavoro.html": {
+      "prima": "2942296c379d8119c43a1871a651b641ef738d60bda0710c8c574dac9f92d503",
+      "dopo": "91058ed924dcca38ad71efd38fb447ae808dd4219d4e68b6ed868b04f8c92faa"
+    },
+    "guida-completa/domande.html": {
+      "prima": "bfdb76885375e2b53e832daf0f1ad41e58fb402560f2a735e8fb65ca936590df",
+      "dopo": "9e72c9e888e81ec71064d52f3328de5564b1a945735f0412df2b80b1f096cd1d"
+    },
+    "guida-completa/guida.html": {
+      "prima": "cf9aca5a965d85c13040ec234d106475248777fd148f4709d1d44fc90cc15bd5",
+      "dopo": "6e6c4db7a70e09e5d7039894257e17e445f7050fe930eda5a6fdb1c876c52550"
+    },
+    "guida-completa/index.html": {
+      "prima": "87771f70be4636b2f5da8b27b5f0459fe64fdcb1d838c67e5c761309ac94941d",
+      "dopo": "7f81c68d17c65e55cb251e590b9aace01eeeb511018ab8c6250ec12a81abc065"
+    }
+  }
+}

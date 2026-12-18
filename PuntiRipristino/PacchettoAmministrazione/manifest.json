@@ -1,0 +1,16 @@
+{
+  "file": {
+    "index.html": {
+      "prima": "00d6ae8d49de07b93985914429d1c005af1be08f4b9d79bbd859634e35f7172b",
+      "dopo": "9d82512a877113b20e4befb35a39e489072e181d594ca62908fc96fd98a0804c"
+    },
+    "preferenze-uffici.js": {
+      "prima": "be1619d8f98f34d75b86138e6ba793ea324fbc59ed7bf6d08105f2f6078059e2",
+      "dopo": "760e1c6a45313451e93cff95d4b554d11a9c42814e35b798d5c3701efbf797fc"
+    },
+    "stile-v2.css": {
+      "prima": "a775d7d7d8ace2ded9d80391f204979f3489e657a6c705a6cfe0ef992936f7d0",
+      "dopo": "71aef150c18a873dabe4cc689e58aecf040909d61d37ce7c65c60c4366fe8e9d"
+    }
+  }
+}

@@ -12,3 +12,6 @@
 
 /* Il piè di pagina resta in fondo anche quando il contenuto è breve. */
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}.site-footer{margin-top:auto!important;flex-shrink:0}
+
+/* Sezione corrente nella navigazione principale. */
+.site-nav a[aria-current="page"]{background:#fff;color:#123d70!important;font-weight:800}.site-nav a[aria-current="page"]:hover{background:#edf4fb;color:#123d70!important}
