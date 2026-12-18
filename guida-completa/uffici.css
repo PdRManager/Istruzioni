@@ -1,0 +1,17 @@
+/* Sezione Uffici, generata da strumenti/sito_uffici.py. */
+.uffici-griglia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.ufficio-carta{display:flex;flex-direction:column;border:1px solid var(--bordo);border-radius:var(--raggio);background:var(--carta);box-shadow:var(--ombra);overflow:hidden;text-decoration:none;color:var(--testo);transition:transform .18s,box-shadow .18s;min-width:0}
+.ufficio-carta:hover{transform:translateY(-3px);box-shadow:var(--ombra-alta)}
+.ufficio-carta:focus-visible,.uffici-indice a:focus-visible{outline:3px solid var(--accento);outline-offset:4px}
+.ufficio-carta img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--bordo);background:var(--riga-alt)}
+.ufficio-carta .ufficio-testo{padding:24px;display:flex;flex-direction:column;flex:1}
+.ufficio-carta h3{margin:8px 0 10px;font-size:1.55rem}.ufficio-carta p{margin:0 0 18px}.ufficio-carta strong{color:var(--accento);margin-top:auto}
+.uffici-etichetta{font-size:.82rem;font-weight:700;color:var(--testo-tenue);text-transform:uppercase;letter-spacing:.07em}
+.uffici-indice{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.uffici-indice a{padding:7px 13px;border:1px solid var(--bordo);border-radius:999px;background:var(--carta);color:var(--accento);text-decoration:none;font-size:.92rem;font-weight:650}
+.uffici-passi{counter-reset:uffici;padding:0;list-style:none;display:grid;gap:16px}.uffici-passi li{counter-increment:uffici;position:relative;padding:16px 20px 16px 66px;background:var(--carta);border:1px solid var(--bordo);border-radius:12px}.uffici-passi li:before{content:counter(uffici);position:absolute;left:18px;top:17px;width:30px;height:30px;display:grid;place-items:center;background:var(--accento);color:#fff;border-radius:50%;font-weight:800}.uffici-passi h3{margin:0 0 5px;font-size:1.1rem}.uffici-passi p{margin:0}
+.ufficio-accesso{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:start}.ufficio-accesso .finestra{margin:0;position:sticky;top:95px}
+.uffici-nota{font-size:.94rem;color:var(--testo-tenue)}.ufficio-schermata{scroll-margin-top:90px}.ufficio-schermata h3{margin-top:30px}.ufficio-schermata .finestra{margin:20px auto}.uffici-griglia.piccole .ufficio-carta img{display:none}
+section[id]{scroll-margin-top:90px}
+@media(max-width:760px){.uffici-griglia,.ufficio-accesso{grid-template-columns:1fr}.ufficio-accesso .finestra{position:static}.ufficio-carta .ufficio-testo{padding:20px}.uffici-passi li{padding:15px 15px 15px 59px}.uffici-passi li:before{left:14px}.uffici-indice{gap:7px}.uffici-indice a{font-size:.88rem}}
+@media(max-width:760px){#imprevisti .comandi{min-width:0;width:100%;table-layout:fixed}#imprevisti .comandi th,#imprevisti .comandi td{padding:12px;overflow-wrap:anywhere}#imprevisti .comandi th:first-child,#imprevisti .comandi td:first-child{width:37%}}
+@media(prefers-reduced-motion:reduce){.ufficio-carta{transition:none}.ufficio-carta:hover{transform:none}}
